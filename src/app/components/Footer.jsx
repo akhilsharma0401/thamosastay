@@ -54,7 +54,7 @@ export default function Footer() {
             <li><a href="#">Contact us</a></li>
           </ul>
           <h4 className="text-sm font-semibold mt-5 mb-2">Address:</h4>
-          <p className="text-sm">1403 Myrtle St. (Corner Spring Street), Calistoga, CA 94515</p>
+          <p className="text-sm">First Floor, Third floor, 5/5, Shaheed Amit Bhardwaj Marg, Sector 5, Malviya Nagar, Jaipur, Rajasthan 302017</p>
           <p className="mt-2"><span className="font-semibold">Phone:</span> 91-8600-210629</p>
           <p><span className="font-semibold">Whats Up:</span> +91-8600-210629</p>
         </div>
